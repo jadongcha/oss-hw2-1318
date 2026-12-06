@@ -1,3 +1,3 @@
 project: oss-hw2-1318
 owner: kimminseo
-status: main-kimminseo
+status: merged-1318 by kimminseo
